@@ -1,0 +1,9 @@
+C:\Users\Asus\Desktop\Casiano Code\INTEG\CASIANO_IT201-WM_LABACT2_MIDTERM-main\Casiano_IT201WM_LabExam2_Midterm\midterm_exam_lab2\bin\Debug\Casiano_IT201WM_LabExam2_Midterm.exe.config
+C:\Users\Asus\Desktop\Casiano Code\INTEG\CASIANO_IT201-WM_LABACT2_MIDTERM-main\Casiano_IT201WM_LabExam2_Midterm\midterm_exam_lab2\bin\Debug\Casiano_IT201WM_LabExam2_Midterm.exe
+C:\Users\Asus\Desktop\Casiano Code\INTEG\CASIANO_IT201-WM_LABACT2_MIDTERM-main\Casiano_IT201WM_LabExam2_Midterm\midterm_exam_lab2\bin\Debug\Casiano_IT201WM_LabExam2_Midterm.pdb
+C:\Users\Asus\Desktop\Casiano Code\INTEG\CASIANO_IT201-WM_LABACT2_MIDTERM-main\Casiano_IT201WM_LabExam2_Midterm\midterm_exam_lab2\obj\Debug\Laboratory_MidtermExam.csproj.AssemblyReference.cache
+C:\Users\Asus\Desktop\Casiano Code\INTEG\CASIANO_IT201-WM_LABACT2_MIDTERM-main\Casiano_IT201WM_LabExam2_Midterm\midterm_exam_lab2\obj\Debug\Casiano_IT201WM_LabExam2_Midterm.Properties.Resources.resources
+C:\Users\Asus\Desktop\Casiano Code\INTEG\CASIANO_IT201-WM_LABACT2_MIDTERM-main\Casiano_IT201WM_LabExam2_Midterm\midterm_exam_lab2\obj\Debug\Laboratory_MidtermExam.csproj.GenerateResource.cache
+C:\Users\Asus\Desktop\Casiano Code\INTEG\CASIANO_IT201-WM_LABACT2_MIDTERM-main\Casiano_IT201WM_LabExam2_Midterm\midterm_exam_lab2\obj\Debug\Laboratory_MidtermExam.csproj.CoreCompileInputs.cache
+C:\Users\Asus\Desktop\Casiano Code\INTEG\CASIANO_IT201-WM_LABACT2_MIDTERM-main\Casiano_IT201WM_LabExam2_Midterm\midterm_exam_lab2\obj\Debug\Casiano_IT201WM_LabExam2_Midterm.exe
+C:\Users\Asus\Desktop\Casiano Code\INTEG\CASIANO_IT201-WM_LABACT2_MIDTERM-main\Casiano_IT201WM_LabExam2_Midterm\midterm_exam_lab2\obj\Debug\Casiano_IT201WM_LabExam2_Midterm.pdb
